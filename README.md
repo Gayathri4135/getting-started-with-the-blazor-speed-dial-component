@@ -33,11 +33,7 @@ This sample demonstrates how to integrate the [Syncfusion Blazor Speed Dial](htt
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the `BlazorButton` project directory.
-
-```bash
-cd BlazorButton
-```
+3. Ensure you are in the repository root directory, where the `BlazorApp_Legends.csproj` file is located.
 4. Restore project dependencies:
 
 ```bash
